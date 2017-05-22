@@ -70,7 +70,7 @@ But beginning at 2017-05-18 23:34:27, the same prefix (190.113.89.0/24) was also
 - Done: setup a build script with the two libraries and a sample C++ main
 - Done: isolate the API accesses into helper classes / wrap them so we can work on data
 - Done: replicate basic bgpreader functionality
-- TODO: make program options conform to the bgpreader interface, so we can work on local data and test cases that we know contain a specific event (e.g. metadata pointing to RIB and update dumps in a cvsfile for test cases)
+- Done: make program options conform to the bgpreader interface, so we can work on local data and test cases that we know contain a specific event (e.g. metadata pointing to RIB and update dumps in a cvsfile for test cases)
 - TODO: decide on what data structures we need to put the raw data into (see above) in order to be able to observe the events we are considering to detect.
 - TODO: pick one or more libraries implementing this data structure (graph, prefix tree, etc.) assuming we go for a ready-made solution (we should)
 
